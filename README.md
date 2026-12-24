@@ -40,7 +40,11 @@ If any Error, correct it in code and execute again
 Verify the generated waveform using Tabulation and Model Waveform
 
 PROGRAM:
+<img width="1599" height="1226" alt="image" src="https://github.com/user-attachments/assets/35c84633-598a-44ca-a2ae-8c9a72aa03df" />
+<img width="911" height="1534" alt="image" src="https://github.com/user-attachments/assets/059db28c-7b24-403f-9822-9857c23ce99e" />
 
 OUTPUT:
+<img width="1600" height="932" alt="image" src="https://github.com/user-attachments/assets/3d0b2240-7a4c-4693-98bb-e9b9814ede46" />
 
 RESULT:
+<img width="1368" height="371" alt="image" src="https://github.com/user-attachments/assets/1f4ecb60-aca7-477f-9bb2-4922dd947ebf" />
